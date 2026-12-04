@@ -1,0 +1,119 @@
+# ==========================================
+# Environment Variables and Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+
+# ==========================================
+# Python Virtual Environments
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+
+# ==========================================
+# Python Cache and Compiled Files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# LangGraph Local Data
+# ==========================================
+.langgraph_api/
+.langgraph/
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/
+.profile_default/
+ipython_config.py
+
+# ==========================================
+# VS Code and Other IDEs
+# ==========================================
+.vscode/
+.idea/
+.history/
+*.swp
+*.swo
+
+# ==========================================
+# Logs and Temporary Files
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# ==========================================
+# Local Databases and Checkpoints
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+checkpoints/
+
+# ==========================================
+# Local Vector Stores and Embeddings
+# ==========================================
+chroma_db/
+chroma/
+faiss_index/
+vectorstore/
+vectorstores/
+embeddings/
+qdrant_storage/
+
+# ==========================================
+# Python Build and Distribution
+# ==========================================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# ==========================================
+# Testing and Code Analysis
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Credentials and Private Keys
+# ==========================================
+credentials.json
+service_account.json
+secrets.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
